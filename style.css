@@ -184,8 +184,8 @@ button:disabled {
   background-size: contain;
 }
 
-#villaine { background-image: url("villaine.svg"); }
 #body { background-image: url("body.svg"); }
+#villaine { background-image: url("villaine.svg"); }
 #krekls { background-image: url("krekls.svg"); }
 #brunci { background-image: url("brunci.svg"); }
 #josta { background-image: url("josta.svg"); }
