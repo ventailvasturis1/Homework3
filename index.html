@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Save the dancing costume: Latvian symbols guessing game</title>
+  <script src="script.js" defer> </script>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="belt left-belt"></div>
+  <div class="belt right-belt"></div>
+
+  <header>
+    <h1>Don't lose the clothes!</h1>
+    <p>Get a letter wrong and the tautumeita loses part of her outfit. Guess Latvia's national symbols!</p>
+  </header>
+
+  <nav class="tabs">
+    <button id="tab-game" class="active">Guess the Symbol</button>
+    <button id="tab-cuisine">Explore Latvian Cuisine</button>
+  </nav>
+
+  <main>
+    <section id="game">
+      <div class="card dancer">
+        <div id="girl" title="A young woman in a Latvian folk costume">
+          <div id="villaine" class="layer"></div>
+          <div id="body" class="layer"></div>
+          <div id="krekls" class="layer"></div>
+          <div id="brunci" class="layer"></div>
+          <div id="josta" class="layer"></div>
+          <div id="left-pastala" class="layer"></div>
+          <div id="right-pastala" class="layer"></div>
+          <div id="sakta" class="layer"></div>
+          <div id="vainags" class="layer"></div>
+        </div>
+        <ul id="wardrobe">
+          <li id="villaine-name">Villaine (shawl)</li>
+          <li id="vainags-name">Vainags (crown)</li>
+          <li id="sakta-name">Sakta (brooch)</li>
+          <li id="josta-name">Josta (belt)</li>
+          <li id="left-pastala-name">Left pastala</li>
+          <li id="right-pastala-name">Right pastala</li>
+        </ul>
+      </div>
+
+      <div class="card play">
+        <p id="progress" class="small"></p>
+        <div id="word"></div>
+        <p id="status"></p>
+
+        <button id="hint-btn" class="btn secondary">Show hint</button>
+        <p id="hint" class="hidden"></p>
+
+        <div id="keyboard"></div>
+
+        <div id="context" class="hidden">
+          <article class="symbol hidden" data-word="WHITE WAGTAIL" data-hint="It is Latvia's national bird.">
+            <div class="art wagtail" title="white wagtail"></div>
+            <h3>WHITE WAGTAIL (Baltā cielava)</h3>
+            <p>A familiar bird of Latvian farmsteads, found all over the country and praised in folklore. Latvian ornithologists chose it as the national bird in 1965, and the International Council for Bird Preservation approved the choice in 1969.</p>
+          </article>
+          <article class="symbol hidden" data-word="LADYBUG" data-hint="It is Latvia's national insect.">
+            <div class="art ladybird" title="ladybird"></div>
+            <h3>LADYBUG (Divpunktu mārīte)</h3>
+            <p>The two-spot ladybug is one of the most common ladybirds in Latvia. Its Latvian name comes from the ancient deity Māra, and it is seen as a sign of good luck. The Latvian Entomological Society proposed it as a national symbol in 1991.</p>
+          </article>
+          <article class="symbol hidden" data-word="DAISY" data-hint="It is Latvia's national flower.">
+            <div class="art daisy" title="daisy"></div>
+            <h3>DAISY (Parastā pīpene)</h3>
+            <p>The oxeye daisy is one of the best-loved flowers and has many regional names. Members of the Latvian Botanical Society chose it in an open vote. It has been used in folk medicine and for dyeing yarn.</p>
+          </article>
+          <article class="symbol hidden" data-word="OAK" data-hint="It is a national tree that stands for strength and might.">
+            <div class="art oak" title="oak"></div>
+            <h3>OAK (Parastais ozols)</h3>
+            <p>Latvians have called the oak God's tree and the home of the thunder god Pērkons. It is praised in many folk songs, appears on the national coat of arms, and its wood is used for furniture and barrels.</p>
+          </article>
+          <article class="symbol hidden" data-word="LINDEN" data-hint="It is a national tree that stands for femininity.">
+            <div class="art linden" title="linden"></div>
+            <h3>LINDEN (Parastā liepa)</h3>
+            <p>The linden was once held sacred: people left offerings by it to ask for the goodwill of ancient deities. Its soft wood was used to make the kokle (a traditional string instrument), spoons and bowls, and its blossom makes herbal tea.</p>
+          </article>
+          <article class="symbol hidden" data-word="AMBER" data-hint="It is Latvia's national gemstone, also called the stone of the Sun.">
+            <div class="art amber" title="amber"></div>
+            <h3>AMBER (Dzintars)</h3>
+            <p>Amber has been prized here since prehistoric times, and Latvia is sometimes called Amberland. It drew the attention of the ancient world to the Baltic coast, at the start of the amber road. Today it is used in jewellery, art and cosmetics.</p>
+          </article>
+        </div>
+
+        <div class="controls">
+          <button id="next-btn" class="btn">Next word</button>
+          <button id="reset-btn" class="btn secondary">Reset</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="cuisine" class="hidden">
+      <div class="card intro">
+        <h2>A taste of Latvia</h2>
+        <p>Latvian cooking grew out of farm life and a cool north-eastern European climate. People used what the land and water gave them: grain, dairy, pork, fish, berries, mushrooms, and nuts.</p>
+        <p>Rye and barley are old staples, first eaten as whole grains and porridge, with baked bread following from around the 10th century. Butter, milk and cheese became important in celebrations and rituals. Potatoes arrived around the turn of the 19th century, and sweet dishes such as debesmanna spread from the late 19th century.</p>
+        <p>Everyday food was modest and often boiled, salted or soured, while meat was saved for festivals. Today dishes such as grey peas with bacon, dark rye bread and "sklandrauši" are celebrated as part of national heritage.</p>
+        <p class="small">Summarized from <a href="https://enciklopedija.lv/skirklis/4980-tradicion%C4%81l%C4%81-virtuve-Latvij%C4%81" target="_blank" rel="noopener">Traditional cuisine in Latvia, Nacionālā enciklopēdija</a> (in Latvian). The recipes below are home-kitchen versions and are not taken from that article.</p>
+      </div>
+      <div id="recipes">
+        <article class="card recipe">
+          <div class="picture rye-bread" title="Illustration of Rye Bread"></div>
+          <h3>Rye Bread</h3>
+          <p><em>Rupjmaize</em><br><span class="small">1 large loaf · about 2 days, mostly waiting</span></p>
+          <details>
+            <summary>Show recipe</summary>
+            <h4>Ingredients</h4>
+            <ul>
+              <li>600 g wholemeal rye flour, plus extra for dusting</li>
+              <li>400 ml boiling water</li>
+              <li>150 g active rye sourdough starter</li>
+              <li>Up to 100 ml lukewarm water</li>
+              <li>3 tbsp dark rye malt (optional)</li>
+              <li>2 tbsp sugar</li>
+              <li>10 g salt</li>
+              <li>1 tsp caraway seeds</li>
+            </ul>
+            <h4>Method</h4>
+            <ol>
+              <li>Pour the boiling water over 200 g of the flour, the malt and the caraway. Stir, cover and leave somewhere warm for 4–6 hours.</li>
+              <li>When lukewarm, stir in the starter. Cover and ferment for 12–18 hours until bubbly and sour.</li>
+              <li>Add the remaining flour, sugar, salt and enough water to make a heavy, sticky dough. Knead well.</li>
+              <li>Shape a loaf with wet hands on a lined tray. Cover and let rise for 1–2 hours, until small cracks appear.</li>
+              <li>Bake at 250°C for 15 minutes, then at 180°C for 60–75 minutes.</li>
+              <li>Brush with water, wrap in a cloth and cool completely before slicing.</li>
+            </ol>
+          </details>
+        </article>
+        <article class="card recipe">
+          <div class="picture debesmanna" title="Illustration of Debesmanna"></div>
+          <h3>Debesmanna</h3>
+          <p><em>Semolina berry mousse</em><br><span class="small">Serves 6 · 40 minutes</span></p>
+          <details>
+            <summary>Show recipe</summary>
+            <h4>Ingredients</h4>
+            <ul>
+              <li>300 g cranberries or redcurrants</li>
+              <li>1 litre water</li>
+              <li>150 g sugar (to taste)</li>
+              <li>100 g semolina</li>
+              <li>Cold milk, to serve</li>
+            </ul>
+            <h4>Method</h4>
+            <ol>
+              <li>Boil the berries in the water for 10 minutes, then strain, pressing out the juice.</li>
+              <li>Return the juice to the pan, add the sugar and bring to a boil.</li>
+              <li>Whisk in the semolina in a thin stream. Simmer for 8–10 minutes, stirring.</li>
+              <li>Cool until lukewarm, then whip with a mixer for about 10 minutes until pale pink and fluffy.</li>
+              <li>Serve in bowls with cold milk.</li>
+            </ol>
+          </details>
+        </article>
+        <article class="card recipe">
+          <div class="picture rye-bread-layered-dessert" title="Illustration of Rye Bread Layered Dessert"></div>
+          <h3>Rye Bread Layered Dessert</h3>
+          <p><em>Rupjmaizes kārtojums</em><br><span class="small">Serves 4 · 30 minutes plus chilling</span></p>
+          <details>
+            <summary>Show recipe</summary>
+            <h4>Ingredients</h4>
+            <ul>
+              <li>250 g day-old dark rye bread</li>
+              <li>1 tbsp butter</li>
+              <li>2 tbsp brown sugar</li>
+              <li>1 tsp cinnamon</li>
+              <li>300 ml whipping cream</li>
+              <li>1 tbsp icing sugar</li>
+              <li>200 g lingonberry or cranberry jam</li>
+            </ul>
+            <h4>Method</h4>
+            <ol>
+              <li>Grate or blitz the bread into crumbs.</li>
+              <li>Toast the crumbs in butter with the brown sugar and cinnamon for 5 minutes. Cool.</li>
+              <li>Whip the cream with the icing sugar to soft peaks.</li>
+              <li>Layer crumbs, jam and cream in glasses, then repeat.</li>
+              <li>Chill for at least 1 hour before serving.</li>
+            </ol>
+          </details>
+        </article>
+        <article class="card recipe">
+          <div class="picture bacon-buns" title="Illustration of Bacon Buns"></div>
+          <h3>Bacon Buns</h3>
+          <p><em>Speķa pīrādziņi</em><br><span class="small">About 35 buns · 2½ hours</span></p>
+          <details>
+            <summary>Show recipe</summary>
+            <h4>Ingredients</h4>
+            <ul>
+              <li>500 g plain flour</li>
+              <li>250 ml warm milk</li>
+              <li>7 g dried yeast</li>
+              <li>80 g melted butter</li>
+              <li>1 egg, plus 1 for brushing</li>
+              <li>1 tbsp sugar</li>
+              <li>1 tsp salt</li>
+              <li>300 g smoked bacon, finely diced</li>
+              <li>1 onion, finely diced</li>
+              <li>Black pepper</li>
+            </ul>
+            <h4>Method</h4>
+            <ol>
+              <li>Mix milk, yeast and sugar and leave for 10 minutes.</li>
+              <li>Add flour, egg, butter and salt. Knead until smooth, then let rise for 1 hour.</li>
+              <li>Gently fry the bacon and onion, add pepper and cool completely.</li>
+              <li>Roll small balls of dough flat, add a spoonful of filling, seal well and bend into a crescent.</li>
+              <li>Place seam-side down, rest for 20 minutes and brush with egg.</li>
+              <li>Bake at 200°C for 12–15 minutes until golden.</li>
+            </ol>
+          </details>
+        </article>
+        <article class="card recipe">
+          <div class="picture grey-peas-with-bacon" title="Illustration of Grey Peas with Bacon"></div>
+          <h3>Grey Peas with Bacon</h3>
+          <p><em>Pelēkie zirņi ar speķi</em><br><span class="small">Serves 4 · 1½ hours plus soaking</span></p>
+          <details>
+            <summary>Show recipe</summary>
+            <h4>Ingredients</h4>
+            <ul>
+              <li>400 g dried grey peas</li>
+              <li>250 g smoked bacon, diced</li>
+              <li>2 onions, chopped</li>
+              <li>Salt and pepper</li>
+              <li>Kefir, to serve</li>
+            </ul>
+            <h4>Method</h4>
+            <ol>
+              <li>Soak the peas in plenty of cold water overnight.</li>
+              <li>Drain, cover with fresh water and simmer for 1–1½ hours until soft but whole. Salt near the end.</li>
+              <li>Fry the bacon until crisp, then add the onions and cook until golden.</li>
+              <li>Drain the peas, top with the bacon and onions, and serve hot with a glass of kefir.</li>
+            </ol>
+          </details>
+        </article>
+        <article class="card recipe">
+          <div class="picture sklandrausis" title="Illustration of Sklandrausis"></div>
+          <h3>Sklandrausis</h3>
+          <p><em>Sklandrauši, carrot and potato tarts</em><br><span class="small">About 12 tarts · 1½ hours</span></p>
+          <details>
+            <summary>Show recipe</summary>
+            <h4>Ingredients</h4>
+            <ul>
+              <li>Dough: 250 g rye flour, 50 g butter, about 120 ml water, pinch of salt</li>
+              <li>Potato layer: 400 g potatoes, 50 ml milk, 20 g butter, salt</li>
+              <li>Carrot layer: 400 g carrots, 1 egg, 3 tbsp sour cream, 2 tbsp sugar</li>
+              <li>Extra sour cream for brushing</li>
+            </ul>
+            <h4>Method</h4>
+            <ol>
+              <li>Make a firm dough, rest it for 30 minutes, then roll thinly and cut 10 cm rounds.</li>
+              <li>Pinch up the edges of each round to form a shallow case.</li>
+              <li>Boil and mash the potatoes with milk, butter and salt.</li>
+              <li>Boil and mash the carrots, then mix with the egg, sour cream and sugar.</li>
+              <li>Fill each case with a potato layer, then a carrot layer, and brush with sour cream.</li>
+              <li>Bake at 220°C for 15–20 minutes.</li>
+            </ol>
+          </details>
+        </article>
+        <article class="card recipe">
+          <div class="picture midsummer-cheese" title="Illustration of Midsummer Cheese"></div>
+          <h3>Midsummer Cheese</h3>
+          <p><em>Jāņu siers</em><br><span class="small">1 wheel · 1 hour plus overnight pressing</span></p>
+          <details>
+            <summary>Show recipe</summary>
+            <h4>Ingredients</h4>
+            <ul>
+              <li>3 litres whole milk (not UHT)</li>
+              <li>1 kg dry curd cheese (biezpiens)</li>
+              <li>3 eggs</li>
+              <li>100 g sour cream</li>
+              <li>50 g butter</li>
+              <li>2 tsp caraway seeds</li>
+              <li>2 tsp salt</li>
+            </ul>
+            <h4>Method</h4>
+            <ol>
+              <li>Heat the milk to about 90°C without boiling.</li>
+              <li>Stir in the curd cheese and heat gently until the curds gather and the whey turns yellowish and clear.</li>
+              <li>Strain through cheesecloth and squeeze out the whey.</li>
+              <li>Melt the butter in a pot, add the curds, then the eggs beaten with sour cream, caraway and salt.</li>
+              <li>Stir over low heat for 10–15 minutes until smooth, glossy and pulling from the sides.</li>
+              <li>Tie tightly in the cloth, press under a weight in the fridge overnight, and slice.</li>
+            </ol>
+          </details>
+        </article>
+        <article class="card recipe">
+          <div class="picture bukstinputra" title="Illustration of Bukstiņputra"></div>
+          <h3>Bukstiņputra</h3>
+          <p><em>Barley and potato porridge</em><br><span class="small">Serves 4 · 1½ hours plus soaking</span></p>
+          <details>
+            <summary>Show recipe</summary>
+            <h4>Ingredients</h4>
+            <ul>
+              <li>150 g pearl barley</li>
+              <li>500 g potatoes, diced</li>
+              <li>1 litre water</li>
+              <li>500 ml milk</li>
+              <li>150 g smoked bacon, diced</li>
+              <li>1 onion, chopped</li>
+              <li>Salt</li>
+            </ul>
+            <h4>Method</h4>
+            <ol>
+              <li>Soak the barley overnight and drain.</li>
+              <li>Simmer it in the water for about 40 minutes.</li>
+              <li>Add the potatoes and salt and cook for 20 minutes, until soft.</li>
+              <li>Pour in the milk and simmer gently for 10 minutes, stirring so it does not stick.</li>
+              <li>Fry the bacon and onion and spoon over each bowl.</li>
+            </ol>
+          </details>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    National symbol facts adapted from
+    <a href="https://enciklopedija.lv/skirklis/5068-Latvijas-nacion%C4%81lie-simboli" target="_blank" rel="noopener">Nacionālā enciklopēdija</a>.
+  </footer>
+</body>
+</html>

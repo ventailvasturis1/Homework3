@@ -1,0 +1,287 @@
+body {
+  margin: 0;
+  padding: 0 20px;
+  font-family: Georgia, serif;
+  background-color: #f7f1e3;
+  color: #2b2420;
+  line-height: 1.5;
+}
+
+.hidden {
+  display: none !important;
+}
+
+header {
+  background-color: #9e1b32;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
+
+h1 {
+  font-size: 1.4rem;
+}
+
+a {
+  color: #9e1b32;
+}
+
+main {
+  padding: 10px 8px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+}
+
+.belt {
+  position: fixed;
+  top: 0;
+  width: 20px;
+  height: 100%;
+  background-image: url("images/images/belt.svg");
+  background-repeat: repeat-y;
+  background-size: 100%;
+}
+
+.left-belt {
+  left: 0;
+}
+
+.right-belt {
+  right: 0;
+}
+
+button {
+  font-family: Georgia, serif;
+  font-size: 1rem;
+  background-color: white;
+  color: #9e1b32;
+  border: 2px solid #9e1b32;
+  border-radius: 8px;
+  padding: 6px 14px;
+  cursor: pointer;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.tabs {
+  text-align: center;
+  padding-top: 10px;
+}
+
+.tabs .active {
+  background-color: #9e1b32;
+  color: white;
+}
+
+.card {
+  background-color: white;
+  border: 1px solid #e2d8c2;
+  border-radius: 14px;
+  padding: 12px;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+#girl {
+  position: relative;
+  width: 8rem;
+  height: 12rem;
+  margin: 0 auto;
+}
+
+.layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+
+#girl .lost {
+  display: none;
+}
+
+#wardrobe {
+  list-style: none;
+  padding: 0;
+}
+
+#wardrobe li {
+  display: inline-block;
+  background-color: #2f5d46;
+  color: white;
+  border-radius: 20px;
+  padding: 2px 10px;
+  margin: 2px;
+  font-size: 0.8rem;
+}
+
+#wardrobe li.lost {
+  background-color: #ddd5c5;
+  color: #6d6354;
+  text-decoration: line-through;
+}
+
+.word-part {
+  display: inline-block;
+  margin: 8px 10px;
+}
+
+.letter {
+  display: inline-block;
+  width: 1.1rem;
+  height: 2rem;
+  margin: 0 2px;
+  border-bottom: 3px solid #2b2420;
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.missed {
+  color: #9e1b32;
+}
+
+#keyboard button {
+  width: 2.2rem;
+  height: 2.5rem;
+  padding: 0;
+  margin: 2px;
+  color: #2b2420;
+}
+
+#keyboard button.right {
+  opacity: 1;
+  background-color: #2f5d46;
+  color: white;
+}
+
+#keyboard button.wrong {
+  background-color: #ddd5c5;
+}
+
+#context {
+  text-align: left;
+  background-color: #f7f1e3;
+  border-left: 6px solid #9e1b32;
+  padding: 4px 16px;
+  margin: 12px 0;
+}
+.art,
+.picture {
+  width: 8rem;
+  height: 6rem;
+  margin: 0 auto;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+}
+
+#villaine { background-image: url("images/images/villaine.svg"); }
+#body { background-image: url("images/images/body.svg"); }
+#krekls { background-image: url("images/images/krekls.svg"); }
+#brunci { background-image: url("images/images/brunci.svg"); }
+#josta { background-image: url("images/images/josta.svg"); }
+#left-pastala { background-image: url("images/images/left-pastala.svg"); }
+#right-pastala { background-image: url("images/images/right-pastala.svg"); }
+#sakta { background-image: url("images/images/sakta.svg"); }
+#vainags { background-image: url("images/images/vainags.svg"); }
+.wagtail { background-image: url("images/images/wagtail.svg"); }
+.ladybird { background-image: url("images/images/ladybird.svg"); }
+.daisy { background-image: url("images/images/daisy.svg"); }
+.oak { background-image: url("images/images/oak.svg"); }
+.linden { background-image: url("images/images/linden.svg"); }
+.amber { background-image: url("images/images/amber.svg"); }
+.rye-bread { background-image: url("images/images/rye-bread.svg"); }
+.debesmanna { background-image: url("images/images/debesmanna.svg"); }
+.rye-bread-layered-dessert { background-image: url("images/images/rye-bread-layered-dessert.svg"); }
+.bacon-buns { background-image: url("images/images/bacon-buns.svg"); }
+.grey-peas-with-bacon { background-image: url("images/images/grey-peas-with-bacon.svg"); }
+.sklandrausis { background-image: url("images/images/sklandrausis.svg"); }
+.midsummer-cheese { background-image: url("images/images/midsummer-cheese.svg"); }
+.bukstinputra { background-image: url("images/images/bukstinputra.svg"); }
+
+
+#recipes {
+  display: grid;
+  grid-template-columns: 1fr;
+  column-gap: 16px;
+  align-items: start;
+}
+
+.recipe details {
+  text-align: left;
+}
+
+summary {
+  text-align: center;
+  color: #9e1b32;
+  cursor: pointer;
+}
+
+@media (min-width: 700px) {
+  body {
+    padding: 0 40px;
+  }
+  .belt {
+    width: 40px;
+  }
+  h1 {
+    font-size: 2.2rem;
+  }
+  main {
+    max-width: 960px;
+    margin: 0 auto;
+  }
+  #game {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    column-gap: 20px;
+    align-items: start;
+  }
+  #girl {
+    width: 14rem;
+    height: 21rem;
+  }
+  #recipes {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (min-width: 1440px) {
+  html {
+    font-size: 19px;
+  }
+  body {
+    padding: 0 56px;
+  }
+  .belt {
+    width: 56px;
+  }
+  main {
+    max-width: 1200px;
+  }
+  #recipes {
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+}
+@media (min-width: 1920px) {
+  html {
+    font-size: 24px;
+  }
+  body {
+    padding: 0 76px;
+  }
+  .belt {
+    width: 76px;
+  }
+  main {
+    max-width: 1600px;
+  }
+}
