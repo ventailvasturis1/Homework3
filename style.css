@@ -184,29 +184,29 @@ button:disabled {
   background-size: contain;
 }
 
-#villaine { background-image: url("images/images/villaine.svg"); }
-#body { background-image: url("images/images/body.svg"); }
-#krekls { background-image: url("images/images/krekls.svg"); }
-#brunci { background-image: url("images/images/brunci.svg"); }
-#josta { background-image: url("images/images/josta.svg"); }
-#left-pastala { background-image: url("images/images/left-pastala.svg"); }
-#right-pastala { background-image: url("images/images/right-pastala.svg"); }
-#sakta { background-image: url("images/images/sakta.svg"); }
-#vainags { background-image: url("images/images/vainags.svg"); }
-.wagtail { background-image: url("images/images/wagtail.svg"); }
-.ladybird { background-image: url("images/images/ladybird.svg"); }
-.daisy { background-image: url("images/images/daisy.svg"); }
-.oak { background-image: url("images/images/oak.svg"); }
-.linden { background-image: url("images/images/linden.svg"); }
-.amber { background-image: url("images/images/amber.svg"); }
-.rye-bread { background-image: url("images/images/rye-bread.svg"); }
-.debesmanna { background-image: url("images/images/debesmanna.svg"); }
-.rye-bread-layered-dessert { background-image: url("images/images/rye-bread-layered-dessert.svg"); }
-.bacon-buns { background-image: url("images/images/bacon-buns.svg"); }
-.grey-peas-with-bacon { background-image: url("images/images/grey-peas-with-bacon.svg"); }
-.sklandrausis { background-image: url("images/images/sklandrausis.svg"); }
-.midsummer-cheese { background-image: url("images/images/midsummer-cheese.svg"); }
-.bukstinputra { background-image: url("images/images/bukstinputra.svg"); }
+#villaine { background-image: img src="villaine.svg"; }
+#body { background-image: img src="body.svg"; }
+#krekls { background-image: img src="krekls.svg"; }
+#brunci { background-image: img src="brunci.svg"; }
+#josta { background-image: img src="josta.svg"; }
+#left-pastala { background-image: img src="left-pastala.svg"; }
+#right-pastala { background-image: img src="right-pastala"; }
+#sakta { background-image: img src="sakta.svg"; }
+#vainags { background-image: img src="vainags.svg"; }
+.wagtail { background-image: img src="wagtail.svg"; }
+.ladybird { background-image: img src="ladybird.svg"; }
+.daisy { background-image: img src="daisy.svg"; }
+.oak { background-image: img src="oak.svg"; }
+.linden { background-image: img src="linden.svg"; }
+.amber { background-image: img src="amber.svg"; }
+.rye-bread { background-image: img src="rye-bread.svg"; }
+.debesmanna { background-image: img src ="debesmanna.svg"; }
+.rye-bread-layered-dessert { background-image: img src="rye-bread-layered-dessert.svg"; }
+.bacon-buns { background-image: img src="bacon-buns.svg"; }
+.grey-peas-with-bacon { background-image: img src ="grey-peas-with-bacon.svg"; }
+.sklandrausis { background-image: img src="sklandrausis.svg"; }
+.midsummer-cheese { background-image: img src="midsummer-cheese.svg"; }
+.bukstinputra { background-image: img src="bukstinputra.svg"; }
 
 
 #recipes {
