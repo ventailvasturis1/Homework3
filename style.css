@@ -184,29 +184,29 @@ button:disabled {
   background-size: contain;
 }
 
-#villaine { background-image: img src="villaine.svg"; }
-#body { background-image: img src="body.svg"; }
-#krekls { background-image: img src="krekls.svg"; }
-#brunci { background-image: img src="brunci.svg"; }
-#josta { background-image: img src="josta.svg"; }
-#left-pastala { background-image: img src="left-pastala.svg"; }
-#right-pastala { background-image: img src="right-pastala"; }
-#sakta { background-image: img src="sakta.svg"; }
-#vainags { background-image: img src="vainags.svg"; }
-.wagtail { background-image: img src="wagtail.svg"; }
-.ladybird { background-image: img src="ladybird.svg"; }
-.daisy { background-image: img src="daisy.svg"; }
-.oak { background-image: img src="oak.svg"; }
-.linden { background-image: img src="linden.svg"; }
-.amber { background-image: img src="amber.svg"; }
-.rye-bread { background-image: img src="rye-bread.svg"; }
-.debesmanna { background-image: img src ="debesmanna.svg"; }
-.rye-bread-layered-dessert { background-image: img src="rye-bread-layered-dessert.svg"; }
-.bacon-buns { background-image: img src="bacon-buns.svg"; }
-.grey-peas-with-bacon { background-image: img src ="grey-peas-with-bacon.svg"; }
-.sklandrausis { background-image: img src="sklandrausis.svg"; }
-.midsummer-cheese { background-image: img src="midsummer-cheese.svg"; }
-.bukstinputra { background-image: img src="bukstinputra.svg"; }
+#villaine { background-image: url("villaine.svg"); }
+#body { background-image: url("body.svg"); }
+#krekls { background-image: url("krekls.svg"); }
+#brunci { background-image: url("brunci.svg"); }
+#josta { background-image: url("josta.svg"); }
+#left-pastala { background-image: url("left-pastala.svg"); }
+#right-pastala { background-image: url("right-pastala.svg"); }
+#sakta { background-image: url("sakta.svg"); }
+#vainags { background-image: url("vainags.svg"); }
+.wagtail { background-image: url("wagtail.svg"); }
+.ladybird { background-image: url("ladybird.svg"); }
+.daisy { background-image: url("daisy.svg"); }
+.oak { background-image: url("oak.svg"); }
+.linden { background-image: url("linden.svg"); }
+.amber { background-image: url("amber.svg"); }
+.rye-bread { background-image: url("rye-bread.svg"); }
+.debesmanna { background-image: url("debesmanna.svg"); }
+.rye-bread-layered-dessert { background-image: url("rye-bread-layered-dessert.svg"); }
+.bacon-buns { background-image: url("bacon-buns.svg"); }
+.grey-peas-with-bacon { background-image: url("grey-peas-with-bacon.svg"); }
+.sklandrausis { background-image: url("sklandrausis.svg"); }
+.midsummer-cheese { background-image: url("midsummer-cheese.svg"); }
+.bukstinputra { background-image: url("bukstinputra.svg"); }
 
 
 #recipes {
